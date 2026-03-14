@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>ระบบเช็คอินเข้างาน</title>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icon.png">
+    <meta name="theme-color" content="#3b82f6">
+</head>
+
+<body>
+    <div class="app-container">
+
+        <div id="loginSection" class="section">
+            <div class="header-section">
+                <div class="icon-wrapper">👋</div>
+                <h2>ยินดีต้อนรับ</h2>
+                <p>กรุณาระบุตัวตนสำหรับการเข้าใช้งานครั้งแรก</p>
+            </div>
+
+            <div class="input-section">
+                <label for="employeeName">ชื่อ - นามสกุล</label>
+                <input type="text" id="employeeName" placeholder="ระบุชื่อของคุณ..." autocomplete="off">
+            </div>
+
+            <button onclick="saveName()">บันทึกข้อมูลและเข้าสู่ระบบ</button>
+        </div>
+
+        <div id="checkInSection" class="section hidden">
+            <div class="header-section">
+                <div class="icon-wrapper">📍</div>
+                <h2>เช็คอินเข้างาน</h2>
+                <p id="greetingText">สวัสดี, คุณ ...</p>
+            </div>
+
+            <button id="checkInBtn" onclick="checkIn()">
+                <span id="btnText">คลิกเพื่อเช็คอิน</span>
+            </button>
+
+            <button class="btn-secondary" onclick="logout()">ไม่ใช่คุณ? เปลี่ยนชื่อผู้ใช้</button>
+
+            <div id="statusMessage" class="status-box hidden"></div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
